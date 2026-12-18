@@ -3,13 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
-<meta name="theme-color" content="#0d1422">
+<meta name="theme-color" content="#07090F">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Profe Angel">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="apple-touch-icon" href="icon-192.png">
 <title>Profe Angel</title>
 <style>
@@ -86,10 +88,10 @@ h2.sec{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--m
 .stack>*+*{margin-top:8px}
 .sheet-bg{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:20;opacity:0;pointer-events:none;transition:opacity .2s}
 .sheet-bg.on{opacity:1;pointer-events:auto}
-.sheet{position:fixed;left:0;right:0;bottom:0;max-height:92vh;overflow-y:auto;-webkit-overflow-scrolling:touch;background:#111a2b;border-radius:22px 22px 0 0;z-index:21;padding:10px 18px calc(26px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .28s cubic-bezier(.2,.8,.2,1);max-width:560px;margin:0 auto;border-top:1px solid var(--line)}
+.sheet{position:fixed;left:0;right:0;bottom:0;max-height:92vh;overflow-y:auto;-webkit-overflow-scrolling:touch;background:#0C1019;border-radius:22px 22px 0 0;z-index:21;padding:10px 18px calc(26px + env(safe-area-inset-bottom));transform:translateY(105%);transition:transform .28s cubic-bezier(.2,.8,.2,1);max-width:560px;margin:0 auto;border-top:1px solid var(--line)}
 .sheet.on{transform:none}
 .grab{display:none}
-.shbar{position:sticky;top:-10px;z-index:3;display:flex;justify-content:space-between;align-items:center;margin:-10px -18px 12px;padding:12px 14px 10px;background:#111a2b;border-radius:22px 22px 0 0;border-bottom:1px solid var(--line)}
+.shbar{position:sticky;top:-10px;z-index:3;display:flex;justify-content:space-between;align-items:center;margin:-10px -18px 12px;padding:12px 14px 10px;background:#0C1019;border-radius:22px 22px 0 0;border-bottom:1px solid var(--line)}
 .shbar button{padding:8px 12px;border-radius:10px;background:var(--card2);font-weight:700;font-size:15px;color:var(--tx)}
 .shbar button:first-child{color:var(--acc)}
 .sheet h3{font-size:21px;font-weight:800;letter-spacing:-.01em;margin-bottom:4px}
@@ -138,6 +140,68 @@ h2.sec{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--m
 #splash h1{font-size:40px;font-weight:900;letter-spacing:-.04em;line-height:1.05;margin:10px 0}
 #splash p{color:#b8c4dc;max-width:290px;line-height:1.45}
 #splash .btn{max-width:300px;margin-top:34px;font-size:16px;padding:16px}
+/* ===== Tema Neón deportivo ===== */
+:root{--bg:#07090F;--card:#10141F;--card2:#181D2B;--line:#242B3D;--tx:#F3F6FB;--mut:#8A93A8;--acc:#C8FF2E;--acc2:#2EE6D6;--acc-tx:#07090F;--grad:linear-gradient(135deg,#C8FF2E 0%,#2EE6D6 100%);--drive:#4DA3FF;--reves:#FF8A3D;--ok:#34E89E;--warn:#FFB938;--bad:#FF4D6A}
+html,body{font-family:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;left:-20%;right:-20%;top:-10%;height:70vh;background:radial-gradient(ellipse at 80% 0%,rgba(200,255,46,.11),transparent 55%),radial-gradient(ellipse at 0% 15%,rgba(46,230,214,.08),transparent 50%);pointer-events:none;z-index:0}
+main{position:relative;z-index:1}
+header.top{background:rgba(7,9,15,.82)}
+header.top small,.gtxt{background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+header.top h1{font-weight:800;letter-spacing:-.03em}
+.profbtn{box-shadow:0 0 0 2px var(--bg),0 0 0 4px rgba(200,255,46,.7)}
+button,.btn,.card,.pick,.chip,.day{transition:transform .14s ease,background .2s,border-color .2s,box-shadow .2s}
+button:active,.btn:active,.pick:active{transform:scale(.97)}
+.card{background:linear-gradient(180deg,#131826,#0E121C);border:1px solid rgba(255,255,255,.055)}
+.btn{background:var(--grad);color:var(--acc-tx);box-shadow:0 10px 26px -10px rgba(200,255,46,.55);letter-spacing:-.01em}
+.btn.sec{background:var(--card2);color:var(--tx);box-shadow:none;border:1px solid rgba(255,255,255,.06)}
+.btn.wa{background:linear-gradient(135deg,#2BE07A,#1DBE5B);color:#04220F;box-shadow:0 10px 26px -12px rgba(37,211,102,.6)}
+.btn.danger{background:rgba(255,77,106,.12);color:var(--bad);box-shadow:none}
+.fab{background:var(--grad);box-shadow:0 12px 32px -6px rgba(200,255,46,.55),0 0 0 6px rgba(200,255,46,.08)}
+.fab svg{width:28px;height:28px;stroke:#07090F;stroke-width:2.6}
+nav.tabs{background:rgba(9,12,19,.9);border-top:1px solid rgba(255,255,255,.06)}
+nav.tabs button{position:relative}
+nav.tabs button.on{color:var(--acc)}
+nav.tabs button.on svg{filter:drop-shadow(0 0 8px rgba(200,255,46,.65))}
+nav.tabs button.on::before{content:"";position:absolute;top:-7px;width:28px;height:3px;border-radius:0 0 4px 4px;background:var(--grad)}
+.chip.on,.day.on,.seg button.on{background:var(--grad);border-color:transparent;color:var(--acc-tx)}
+.day.hoy{border-color:rgba(200,255,46,.6)}
+.grid .c.on{background:var(--grad)}
+.meter i{background:var(--grad)}
+.pick{background:linear-gradient(180deg,#131826,#0F131D);border:1.5px solid rgba(255,255,255,.05)}
+.pick.on{border-color:var(--acc);background:linear-gradient(135deg,rgba(200,255,46,.10),rgba(46,230,214,.05))}
+.pick.on .ck{background:var(--grad);border-color:transparent}
+.opp{border:1.5px solid transparent;background:linear-gradient(#10141F,#10141F) padding-box,linear-gradient(135deg,rgba(200,255,46,.75),rgba(46,230,214,.45)) border-box}
+.tip{background:rgba(46,230,214,.06);border:1px solid rgba(46,230,214,.22);color:#C9F5F0}
+.badge.b-cat{background:#222a3d}
+.b-ok{background:rgba(52,232,158,.14);color:var(--ok)}
+.b-warn{background:rgba(255,185,56,.14);color:var(--warn)}
+.ev .bar{box-shadow:0 0 12px currentColor}
+.slot.full{background:linear-gradient(135deg,#1A2031,#141927)}
+.sheet{background:#0C1019;border-top:1px solid rgba(255,255,255,.08)}
+.shbar{background:#0C1019}
+.sheet-bg{background:rgba(3,5,10,.7);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.ico{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none;vertical-align:-4px}
+h2.sec .ico{width:16px;height:16px;vertical-align:-3px;margin-right:4px;color:var(--acc)}
+.hero{padding:22px 18px 18px;background:radial-gradient(circle at 100% 0%,rgba(200,255,46,.24),transparent 45%),radial-gradient(circle at 0% 100%,rgba(46,230,214,.16),transparent 50%),linear-gradient(160deg,#151B2C,#0A0D15);border:1px solid rgba(255,255,255,.07);box-shadow:0 20px 50px -25px rgba(200,255,46,.35)}
+.hero h2{max-width:100%;font-size:29px}
+.hero small{background:none;color:var(--mut);-webkit-text-fill-color:currentColor}
+.hring{display:flex;align-items:center;gap:14px;margin-top:16px;padding:12px;border-radius:16px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.06)}
+.hring b{font-size:20px;display:block;letter-spacing:-.02em}
+.rp{animation:ringin 1.1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes ringin{from{stroke-dashoffset:var(--c)}}
+.quick button{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.07)}
+.quick button span{display:grid;place-items:center;width:38px;height:38px;margin:0 auto 6px;border-radius:12px;background:rgba(200,255,46,.12);color:var(--acc)}
+.quick button span .ico{width:20px;height:20px}
+.stat b{font-size:25px}
+.steps .st.done .n{background:var(--grad)}
+input[type=search]{padding-left:42px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238A93A8' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m21 21-4.3-4.3'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:14px 50%;background-size:18px}
+main.anim>*{animation:up .45s cubic-bezier(.2,.8,.2,1) both}
+main.anim>*:nth-child(2){animation-delay:.04s}main.anim>*:nth-child(3){animation-delay:.08s}main.anim>*:nth-child(4){animation-delay:.12s}main.anim>*:nth-child(5){animation-delay:.16s}main.anim>*:nth-child(n+6){animation-delay:.2s}
+@keyframes up{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+#splash{background:radial-gradient(circle at 50% 28%,rgba(200,255,46,.22),transparent 50%),radial-gradient(circle at 50% 100%,rgba(46,230,214,.14),transparent 55%),#07090F}
+#splash .btn{background:var(--grad)}
+.toast{background:var(--grad);color:var(--acc-tx)}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -146,7 +210,7 @@ h2.sec{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--m
   <button class="av profbtn" id="hdrP" onclick="sheetProfe()"></button>
 </header>
 <main id="main"></main>
-<button class="fab" id="fab" onclick="fabAction()">+</button>
+<button class="fab" id="fab" onclick="fabAction()" aria-label="Agregar"><svg viewBox="0 0 24 24" fill="none" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
 <nav class="tabs">
   <button data-t="hoy" onclick="go('hoy')"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Hoy</button>
   <button data-t="agenda" onclick="go('agenda')"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Agenda</button>
@@ -157,11 +221,11 @@ h2.sec{font-size:12px;text-transform:uppercase;letter-spacing:.1em;color:var(--m
 <div class="sheet" id="sheet"></div>
 <div class="toast" id="toast"></div>
 <div id="splash" onclick="entrar()">
-  <svg viewBox="0 0 512 512"><circle cx="256" cy="256" r="230" fill="#d6ff3d"/><path d="M110 110c90 75 90 217 0 292M402 110c-90 75-90 217 0 292" fill="none" stroke="#0d1422" stroke-width="22" stroke-linecap="round"/></svg>
+  <svg viewBox="0 0 512 512"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C8FF2E"/><stop offset="1" stop-color="#2EE6D6"/></linearGradient></defs><circle cx="256" cy="256" r="230" fill="url(#sg)"/><path d="M110 110c90 75 90 217 0 292M402 110c-90 75-90 217 0 292" fill="none" stroke="#07090F" stroke-width="22" stroke-linecap="round"/></svg>
   <small id="spSub">Profe Pádel</small>
   <h1 id="spT">¡Hola!</h1>
   <p>Tus clases, tus alumnos y tus canchas abiertas, todo organizado en un solo lugar.</p>
-  <button class="btn">Entrar a la cancha 🎾</button>
+  <button class="btn">Entrar a la cancha →</button>
 </div>
 
 <script>window.CFG={mode:"personal",key:"profepadel_angel_v1",profe:"Angel"};</script>
@@ -195,6 +259,29 @@ const first=n=>n.trim().split(/\s+/)[0];
 const av=(a,cls='')=>`<div class="av ${cls}" style="background:${color(a.id)}">${esc(ini(a.nombre))}</div>`;
 const posB=p=>`<span class="badge b-${p}">${p}</span>`;
 const catB=c=>`<span class="badge b-cat">${c}ª</span>`;
+const ICONS={user:'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/>',
+cal:'<rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18M12 14v4M10 16h4"/>',
+court:'<rect x="4" y="2" width="16" height="20" rx="2"/><path d="M4 12h16M12 2v6M12 16v6"/>',
+zap:'<path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/>',flag:'<path d="M4 22V4M4 4h13l-2 4 2 4H4"/>',
+phone:'<rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/>',lock:'<rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
+cash:'<rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/><path d="M6 12h.01M18 12h.01"/>',
+alert:'<path d="M12 3 2 21h20L12 3z"/><path d="M12 10v4M12 17h.01"/>',note:'<rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/>',
+star:'<path fill="currentColor" stroke="none" d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3L2.9 9.5l6.3-.9z"/>',
+trophy:'<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/>',
+wa:'<path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5z"/>',
+down:'<path d="M12 3v12M7 10l5 5 5-5M5 21h14"/>',up:'<path d="M12 21V9M7 14l5-5 5 5M5 3h14"/>',check:'<path d="m5 12 5 5 9-10"/>'};
+const ic=(n,st='')=>`<svg class="ico" viewBox="0 0 24 24" style="${st}">${ICONS[n]}</svg>`;
+function ring(p){const r=30,c=+(2*Math.PI*r).toFixed(1);return `<svg width="74" height="74" viewBox="0 0 74 74"><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C8FF2E"/><stop offset="1" stop-color="#2EE6D6"/></linearGradient></defs><circle cx="37" cy="37" r="${r}" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="8"/><circle class="rp" cx="37" cy="37" r="${r}" fill="none" stroke="url(#rg)" stroke-width="8" stroke-linecap="round" stroke-dasharray="${c}" stroke-dashoffset="${(c*(1-p)).toFixed(1)}" transform="rotate(-90 37 37)" style="--c:${c}"/><text x="37" y="42" text-anchor="middle" font-size="15" font-weight="800" fill="#F3F6FB" font-family="Plus Jakarta Sans,sans-serif">${Math.round(p*100)}%</text></svg>`}
+function confetti(n=130){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const cv=document.createElement('canvas'),dpr=devicePixelRatio||1;cv.style.cssText='position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60';document.body.appendChild(cv);
+  const W=cv.width=innerWidth*dpr,H=cv.height=innerHeight*dpr,x=cv.getContext('2d'),cols=['#C8FF2E','#2EE6D6','#FFFFFF','#4DA3FF','#FF8A3D'];
+  const ps=Array.from({length:n},()=>({x:W/2+(Math.random()-.5)*W*.2,y:H*.42,vx:(Math.random()-.5)*W*.022,vy:-(Math.random()*.028+.008)*H,r:(5+Math.random()*6)*dpr,c:cols[Math.random()*cols.length|0],a:Math.random()*6,va:(Math.random()-.5)*.35}));
+  let t=0;(function f(){t++;x.clearRect(0,0,W,H);ps.forEach(p=>{p.vy+=H*.0009;p.vx*=.985;p.x+=p.vx;p.y+=p.vy;p.a+=p.va;x.save();x.translate(p.x,p.y);x.rotate(p.a);x.globalAlpha=Math.max(0,1-t/150);x.fillStyle=p.c;x.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);x.restore()});t<150?requestAnimationFrame(f):cv.remove()})();
+}
+const buzz=ms=>{try{navigator.vibrate&&navigator.vibrate(ms)}catch(e){}};
+function countUp(el){const to=+el.dataset.n,isM=el.dataset.m==='1',t0=performance.now(),d=900;
+  (function f(t){const k=Math.min(1,(t-t0)/d),e=1-Math.pow(1-k,3),v=to*e;el.textContent=isM?money(v):Math.round(v);if(k<1)requestAnimationFrame(f)})(t0)}
 const tog=(arr,v)=>{const i=arr.indexOf(v);i>=0?arr.splice(i,1):arr.push(v)};
 function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('on'),1900)}
 
@@ -261,7 +348,7 @@ let D=load();save();
 function save(){localStorage.setItem(KEY,JSON.stringify(D))}
 
 /* ================== lógica ================== */
-let ui={stack:[],replace:false,closing:false,pend:null,tab:'hoy',dia:hoy(),sem:0,f:{q:'',cat:0,pos:'',edad:'',dd:'',db:'',club:false},form:null,sheetFn:null};
+let ui={anim:true,stack:[],replace:false,closing:false,pend:null,tab:'hoy',dia:hoy(),sem:0,f:{q:'',cat:0,pos:'',edad:'',dd:'',db:'',club:false},form:null,sheetFn:null};
 const profe=()=>D.profes.find(p=>p.id===D.profe);
 const misAl=()=>D.alumnos.filter(a=>a.profe===D.profe);
 const al=id=>D.alumnos.find(a=>a.id===id);
@@ -316,7 +403,7 @@ function oportunidades(){
 function wa(msg,tel){const t=(tel||'').replace(/\D/g,'');window.open(`https://wa.me/${t}?text=${encodeURIComponent(msg)}`,'_blank')}
 
 /* ================== vistas ================== */
-function go(t){if(t===ui.tab)return;if(ui.tab==='hoy')history.pushState({tab:t},'');else history.replaceState({tab:t},'');ui.tab=t;render();window.scrollTo(0,0)}
+function go(t){if(t===ui.tab)return;ui.anim=true;if(ui.tab==='hoy')history.pushState({tab:t},'');else history.replaceState({tab:t},'');ui.tab=t;render();window.scrollTo(0,0)}
 function render(){
   document.querySelectorAll('nav.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===ui.tab));
   const p=profe();
@@ -324,6 +411,8 @@ function render(){
   $('#hdrP').textContent=ini(p.nombre);$('#hdrP').style.background=color(p.id);
   $('#main').innerHTML=({hoy:vHoy,agenda:vAgenda,alumnos:vAlumnos,canchas:vCanchas})[ui.tab]();
   if(ui.tab==='alumnos')renderLista();
+  const m=$('#main');
+  if(ui.anim!==false){m.classList.remove('anim');void m.offsetWidth;m.classList.add('anim');document.querySelectorAll('[data-n]').forEach(countUp);ui.anim=false}
 }
 function evCard(e){
   if(e.k==='clase'){
@@ -351,26 +440,31 @@ function vHoy(){
   const standalone=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone;
   ui.ops=oportunidades();
   const hr=new Date().getHours(),saludo=hr<13?'Buen día':hr<20?'Buenas tardes':'Buenas noches';
-  let h=`<div class="hero"><svg class="hball" viewBox="0 0 512 512"><circle cx="256" cy="256" r="230" fill="#d6ff3d"/><path d="M110 110c90 75 90 217 0 292M402 110c-90 75-90 217 0 292" fill="none" stroke="#1d2e52" stroke-width="22" stroke-linecap="round"/></svg>
+  const nowH=pad(new Date().getHours())+':'+pad(new Date().getMinutes());
+  const wk0=ymd(lunes(new Date())),wk1=ymd(addD(lunes(new Date()),6));
+  const wcs=D.clases.filter(c=>c.profe===D.profe&&c.fecha>=wk0&&c.fecha<=wk1);
+  const dadas=wcs.filter(c=>c.fecha<hoy()||(c.fecha===hoy()&&c.hora<=nowH)).length;
+  let h=`<div class="hero">
     <small>${saludo} · ${fechaLarga(hoy()).replace('Hoy, ','')}</small>
-    <h2>¡Hola, Profe ${esc(p.nombre)}! 👋</h2>
-    <p>${nClases?`Hoy tenés <b style="color:#fff">${nClases} clase${nClases===1?'':'s'}</b>${ev.length>nClases?' y una cancha abierta':''}. ¡A romperla!`:D.alumnos.length?'Hoy no tenés clases agendadas. ¿Armamos algo?':'Arranquemos cargando a tus alumnos.'}</p>
-    <div class="quick"><button onclick="formAlumno()"><span>👤</span>Alumno</button><button onclick="formClase({fecha:hoy()})"><span>📅</span>Clase</button><button onclick="formCancha({})"><span>🎾</span>Planificar cancha</button></div></div>`;
+    <h2>¡Hola, <span class="gtxt">Profe ${esc(p.nombre)}</span>!</h2>
+    <p>${nClases?`Hoy tenés <b style="color:#fff">${nClases} clase${nClases===1?'':'s'}</b>${ev.length>nClases?' y cancha abierta':''}. ¡A romperla!`:D.alumnos.length?'Hoy no tenés clases agendadas. ¿Armamos algo?':'Arranquemos cargando a tus alumnos.'}</p>
+    ${wcs.length?`<div class="hring">${ring(dadas/wcs.length)}<div class="grow"><b><span data-n="${dadas}">${dadas}</span><span style="color:var(--mut);font-weight:600">/${wcs.length}</span> clases</b><div class="mut">dadas esta semana</div></div></div>`:''}
+    <div class="quick"><button onclick="formAlumno()"><span>${ic('user')}</span>Alumno</button><button onclick="formClase({fecha:hoy()})"><span>${ic('cal')}</span>Clase</button><button onclick="formCancha({})"><span>${ic('court')}</span>Cancha abierta</button></div></div>`;
   if(PERSONAL&&(D.alumnos.length<4||!D.clases.length||!D.canchas.length)){
     const st=[[D.alumnos.length>=1,'Cargá tu primer alumno','Con su categoría, posición y los horarios en que puede jugar.'],
       [D.alumnos.length>=4,'Sumá al menos 4 alumnos','Así la app puede encontrarte huecos para canchas abiertas.'],
       [D.clases.length>=1,'Agendá una clase','Elegí horario y la app te muestra quién está libre.'],
       [D.canchas.length>=1,'Armá tu primera cancha abierta','Te sugiere jugadores por nivel y posición.']];
-    h+=`<div class="card steps"><b style="display:block;margin-bottom:6px">🚀 Primeros pasos</b>${st.map(([d,t,s],i)=>`<div class="st${d?' done':''}"><div class="n">${d?'✓':i+1}</div><div class="grow"><b>${t}</b><div class="mut">${s}</div></div></div>`).join('')}</div>`;
+    h+=`<div class="card steps"><b style="display:block;margin-bottom:6px">${ic('flag','color:var(--acc);margin-right:6px')}Primeros pasos</b>${st.map(([d,t,s],i)=>`<div class="st${d?' done':''}"><div class="n">${d?'✓':i+1}</div><div class="grow"><b>${t}</b><div class="mut">${s}</div></div></div>`).join('')}</div>`;
   }
-  if(!standalone&&!D.tipOff)h+=`<div class="card tip">📲 <b>Instalala como app:</b> en el navegador tocá <b>Compartir → Agregar a inicio</b> (iPhone) o el menú <b>⋮ → Instalar app</b> (Android). <button class="mut" style="display:block;margin-top:8px;color:#9cc7ff" onclick="D.tipOff=true;save();render()">Ocultar</button></div>`;
+  if(!standalone&&!D.tipOff)h+=`<div class="card tip">${ic('phone','margin-right:4px')}<b>Instalala como app:</b> en el navegador tocá <b>Compartir → Agregar a inicio</b> (iPhone) o el menú <b>⋮ → Instalar app</b> (Android). <button class="mut" style="display:block;margin-top:8px;color:var(--acc2)" onclick="D.tipOff=true;save();render()">Ocultar</button></div>`;
   h+=`<div class="stats">
-    <div class="card stat"><b>${nClases}</b><span>clases hoy</span></div>
-    <div class="card stat"><b>${st.clases}</b><span>clases esta semana</span></div>
-    <div class="card stat"><b style="color:var(--ok)">${money(st.cobrado)}</b><span>cobrado esta semana</span></div>
-    <div class="card stat"><b style="color:var(--warn)">${money(st.pendiente)}</b><span>pendiente de cobro</span></div></div>`;
+    <div class="card stat"><b data-n="${nClases}">${nClases}</b><span>clases hoy</span></div>
+    <div class="card stat"><b data-n="${st.clases}">${st.clases}</b><span>clases esta semana</span></div>
+    <div class="card stat"><b style="color:var(--ok)" data-n="${st.cobrado}" data-m="1">${money(st.cobrado)}</b><span>cobrado esta semana</span></div>
+    <div class="card stat"><b style="color:var(--warn)" data-n="${st.pendiente}" data-m="1">${money(st.pendiente)}</b><span>pendiente de cobro</span></div></div>`;
   h+=`<h2 class="sec">Tu día</h2>`+(ev.length?ev.map(evCard).join(''):`<div class="card empty">No tenés nada agendado hoy.</div>`);
-  h+=`<h2 class="sec">💡 Oportunidades de cancha abierta</h2>`;
+  h+=`<h2 class="sec"><span>${ic('zap')}Oportunidades de cancha abierta</span></h2>`;
   h+=ui.ops.length?ui.ops.map((o,i)=>{
     const ps=o.ids.map(al);const dr=ps.filter(a=>a.pos==='Drive').length,rv=ps.filter(a=>a.pos==='Revés').length,am=ps.length-dr-rv;
     return `<div class="card opp"><div class="row"><div class="grow"><div class="big">${fechaLarga(o.fecha)} · ${o.hora}</div>
@@ -399,7 +493,7 @@ function vAgenda(){
 }
 function vAlumnos(){
   const f=ui.f,chip=(k,v,t)=>`<button class="chip${f[k]===v?' on':''}" onclick="setF('${k}',${typeof v==='string'?`'${v}'`:v})">${t}</button>`;
-  return `<input type="search" placeholder="🔍 Buscar alumno…" value="${esc(f.q)}" oninput="ui.f.q=this.value;renderLista()" style="margin-bottom:10px">
+  return `<input type="search" placeholder="Buscar alumno…" value="${esc(f.q)}" oninput="ui.f.q=this.value;renderLista()" style="margin-bottom:10px">
   ${D.profes.length>1?`<div class="chips">${chip('club',false,'Mis alumnos')}${chip('club',true,'Todo el club')}</div>`:''}
   <div class="chips">${chip('cat',0,'Toda categoría')}${[1,2,3,4,5,6,7,8].map(c=>chip('cat',c,c+'ª')).join('')}</div>
   <div class="chips">${chip('pos','','Toda posición')}${POS.map(p=>chip('pos',p,p)).join('')}</div>
@@ -446,13 +540,13 @@ function slotsHtml(c,edit){
 }
 function vCanchas(){
   const l=D.canchas.filter(c=>c.profe===D.profe&&c.fecha>=hoy()).sort((a,b)=>(a.fecha+a.hora).localeCompare(b.fecha+b.hora));
-  let h=`<button class="btn" style="margin-bottom:10px;font-size:16px;padding:16px" onclick="formCancha({})">🎾 Planificar cancha abierta</button><div class="card tip">Elegí el día y la app te muestra <b>todos los alumnos que pueden</b> en cada horario, con su nivel y posición, para que armes la cancha en segundos.</div>`;
+  let h=`<button class="btn" style="margin-bottom:10px;font-size:16px;padding:16px" onclick="formCancha({})">${ic('court')} Planificar cancha abierta</button><div class="card tip">Elegí el día y la app te muestra <b>todos los alumnos que pueden</b> en cada horario, con su nivel y posición, para que armes la cancha en segundos.</div>`;
   h+=l.length?l.map(c=>{const n=necesidad(c);return `<div class="card"><div class="row"><div class="grow"><b style="font-size:16px">${fechaLarga(c.fecha)} · ${c.hora}</b>
     <div class="mut">Cancha ${c.cancha} · Categoría ${c.cat}ª · ${money(c.precio)} c/u</div></div>${n.libres<=0?'<span class="badge b-ok">Completa</span>':''}</div>
     ${n.libres>0?`<div class="need" style="margin-top:8px">${necTxt(c)}</div>`:''}
     <div class="meter"><i style="width:${c.jugadores.length*25}%"></i></div>
     ${slotsHtml(c,false)}
-    <div class="btns"><button class="btn sm" onclick="detalleCancha('${c.id}')">${n.libres>0?'Completar':'Ver detalle'}</button><button class="btn sm wa" onclick="waCancha('${c.id}')">Invitar</button></div></div>`}).join('')
+    <div class="btns"><button class="btn sm" onclick="detalleCancha('${c.id}')">${n.libres>0?'Completar':'Ver detalle'}</button><button class="btn sm wa" onclick="waCancha('${c.id}')">${ic('wa','width:16px;height:16px')} Invitar</button></div></div>`}).join('')
     :`<div class="card empty">No tenés canchas abiertas. Tocá <b>+</b> para crear una.</div>`;
   return h;
 }
@@ -493,9 +587,9 @@ function sheetProfe(){
   sheetNav('profe',()=>sheetProfe());
   if(PERSONAL)return openSheet(`<div class="row" style="margin-bottom:16px"><div class="av lg" style="background:${color('p1')}">${ini(profe().nombre)}</div><div class="grow"><h3>Profe ${esc(profe().nombre)}</h3><div class="mut">${D.alumnos.length} alumnos · ${D.clases.length} clases · ${D.canchas.length} canchas abiertas</div></div></div>
   <div class="field"><label>Tu nombre</label><input value="${esc(profe().nombre)}" onchange="profe().nombre=this.value.trim()||profe().nombre;save();render();toast('Nombre actualizado')"></div>
-  <div class="card tip">🔒 Tus datos se guardan <b>solo en este celular</b>, no se suben a ningún lado. Hacé una copia de seguridad de vez en cuando.</div>
-  <div class="stack"><button class="btn sec" onclick="exportar()">⬇️ Descargar copia de seguridad</button>
-  <label class="btn sec" style="cursor:pointer">⬆️ Restaurar copia<input type="file" accept=".json,application/json" style="display:none" onchange="importar(this.files[0])"></label>
+  <div class="card tip">${ic('lock','margin-right:4px')}Tus datos se guardan <b>solo en este celular</b>, no se suben a ningún lado. Hacé una copia de seguridad de vez en cuando.</div>
+  <div class="stack"><button class="btn sec" onclick="exportar()">${ic('down')} Descargar copia de seguridad</button>
+  <label class="btn sec" style="cursor:pointer">${ic('up')} Restaurar copia<input type="file" accept=".json,application/json" style="display:none" onchange="importar(this.files[0])"></label>
   <button class="btn danger" onclick="if(armedBtn(this,'Tocá de nuevo: se borran TODOS tus datos')){localStorage.removeItem(KEY);D=load();save();ui.dia=hoy();closeSheet();toast('Datos borrados')}">Borrar todos mis datos</button></div>`);
   openSheet(`<h3>Profesor</h3><div class="mut" style="margin-bottom:14px">Cada profe ve su agenda, sus alumnos y sus canchas abiertas.</div>
   ${D.profes.map(p=>`<button class="pick${p.id===D.profe?' on':''}" onclick="D.profe='${p.id}';save();closeSheet();toast('Ahora sos ${esc(p.nombre)}')"><div class="av sm" style="background:${color(p.id)}">${ini(p.nombre)}</div><div class="grow"><b>Profe ${esc(p.nombre)}</b><div class="mut">${D.alumnos.filter(a=>a.profe===p.id).length} alumnos</div></div><span class="ck">${p.id===D.profe?'✓':''}</span></button>`).join('')}
@@ -511,11 +605,11 @@ function detalleClase(id){
   openSheet(`<h3>Clase ${c.tipo.toLowerCase()}</h3><div class="mut" style="margin-bottom:14px">${fechaLarga(c.fecha)} · ${c.hora} hs · Cancha ${c.cancha}</div>
   ${as.map(a=>`<button class="pick" onclick="fichaAlumno('${a.id}')">${av(a,'sm')}<div class="grow"><b>${esc(a.nombre)}</b><div class="mut">${a.cat}ª · ${a.pos} · ${a.edad} años</div></div><span class="mut">›</span></button>`).join('')}
   <div class="card" style="margin-top:8px"><div class="kv"><span>Precio</span><b>${money(c.precio)}</b><span>Estado</span>${c.pagada?'<b style="color:var(--ok)">Pagada ✓</b>':'<b style="color:var(--warn)">Pendiente de cobro</b>'}</div></div>
-  <div class="stack"><button class="btn${c.pagada?' sec':''}" onclick="togPago('${c.id}')">${c.pagada?'Marcar como no pagada':'💵 Marcar como pagada'}</button>
-  <button class="btn wa" onclick="waClase('${c.id}')">Enviar recordatorio por WhatsApp</button>
+  <div class="stack"><button class="btn${c.pagada?' sec':''}" onclick="togPago('${c.id}')">${c.pagada?'Marcar como no pagada':ic('cash')+' Marcar como pagada'}</button>
+  <button class="btn wa" onclick="waClase('${c.id}')">${ic('wa')} Enviar recordatorio por WhatsApp</button>
   <div class="btns" style="margin-top:0"><button class="btn sec" onclick="formClase(${esc(JSON.stringify(c))})">Editar</button><button class="btn danger" onclick="if(armedBtn(this,'¿Seguro?'))borrarClase('${c.id}')">Eliminar</button></div></div>`);
 }
-function togPago(id){const c=D.clases.find(x=>x.id===id);c.pagada=!c.pagada;save();toast(c.pagada?'Pago registrado 💵':'Marcada como pendiente');detalleClase(id)}
+function togPago(id){const c=D.clases.find(x=>x.id===id);c.pagada=!c.pagada;save();toast(c.pagada?'Pago registrado ✓':'Marcada como pendiente');if(c.pagada){confetti(60);buzz(30)}detalleClase(id)}
 function borrarClase(id){D.clases=D.clases.filter(c=>c.id!==id);save();closeSheet();toast('Clase eliminada')}
 function waClase(id){const c=D.clases.find(x=>x.id===id);const a=al(c.alumnos[0]);
   wa(`¡Hola ${first(a?a.nombre:'')}! 🎾 Te recuerdo tu clase de pádel el ${fechaLarga(c.fecha).replace(/^(Hoy|Mañana), /,'')} a las ${c.hora} hs en la cancha ${c.cancha}. ¡Te espero!`,a&&a.tel)}
@@ -533,10 +627,10 @@ function formClase(pre){
   <div class="field"><label>Hora</label><select onchange="ui.form.hora=this.value;formClase()">${horas.map(h=>`<option${h===f.hora?' selected':''}>${h}</option>`).join('')}</select></div></div>
   <div class="two"><div class="field"><label>Cancha</label><select onchange="ui.form.cancha=+this.value">${[1,2,3,4,5,6].map(n=>`<option value="${n}"${n==f.cancha?' selected':''}>Cancha ${n}</option>`).join('')}</select></div>
   <div class="field"><label>Precio</label><input type="number" inputmode="numeric" placeholder="${f.tipo==='Individual'?18000:10000*Math.max(1,f.alumnos.length)}" value="${f.precio}" oninput="ui.form.precio=this.value"></div></div>
-  ${conflicto?`<div class="card" style="background:rgba(255,93,108,.12);color:var(--bad);font-size:13px">⚠️ Ya tenés algo agendado ${fechaCorta(f.fecha)} a las ${f.hora}.</div>`:''}
+  ${conflicto?`<div class="card" style="background:rgba(255,93,108,.12);color:var(--bad);font-size:13px">${ic('alert','margin-right:4px')}Ya tenés algo agendado ${fechaCorta(f.fecha)} a las ${f.hora}.</div>`:''}
   <div class="field"><label>${f.tipo==='Individual'?'Alumno':'Alumnos (hasta 4)'} — ${f.alumnos.length} elegido${f.alumnos.length===1?'':'s'}</label>
   ${lista.map(({a,d,o})=>{const on=f.alumnos.includes(a.id);return `<button class="pick${on?' on':''}" onclick="pickAl('${a.id}')">${av(a,'sm')}<div class="grow"><b>${esc(a.nombre)}</b><div class="mut">${a.cat}ª · ${a.pos}</div></div>${o?'<span class="badge b-bad">Ocupado</span>':d?'<span class="badge b-ok">Libre</span>':'<span class="badge">Fuera de horario</span>'}<span class="ck">${on?'✓':''}</span></button>`}).join('')}</div>
-  <div style="position:sticky;bottom:0;padding-top:8px;background:#111a2b"><button class="btn" onclick="guardarClase()">${f.id?'Guardar cambios':'Agendar clase'}</button></div>`);
+  <div style="position:sticky;bottom:0;padding-top:8px;background:#0C1019"><button class="btn" onclick="guardarClase()">${f.id?'Guardar cambios':'Agendar clase'}</button></div>`);
 }
 function pickAl(id){const f=ui.form;
   if(f.tipo==='Individual')f.alumnos=f.alumnos[0]===id?[]:[id];
@@ -569,7 +663,7 @@ function fichaAlumno(id){
   openSheet(`<div class="row" style="margin-bottom:14px">${av(a,'lg')}<div class="grow"><h3 style="white-space:normal">${esc(a.nombre)}</h3>
     <div style="display:flex;gap:6px;flex-wrap:wrap">${catB(a.cat)}${posB(a.pos)}<span class="badge">${a.edad} años</span><span class="badge">Profe ${esc(pr.nombre)}</span></div></div></div>
   <div class="stats"><div class="card stat"><b>${cs.length}</b><span>clases registradas</span></div><div class="card stat"><b style="color:${deuda?'var(--warn)':'var(--ok)'}">${money(deuda)}</b><span>${deuda?'debe':'al día'}</span></div></div>
-  ${a.notas?`<div class="card"><div class="mut" style="margin-bottom:4px">📝 Notas del profe</div>${esc(a.notas)}</div>`:''}
+  ${a.notas?`<div class="card"><div class="mut" style="margin-bottom:4px">${ic('note','margin-right:4px;width:16px;height:16px')}Notas del profe</div>${esc(a.notas)}</div>`:''}
   <h2 class="sec" style="margin-top:14px">Disponibilidad <span style="text-transform:none;letter-spacing:0">tocá para editar</span></h2>
   <div class="card">${gridDisp(a.disp,'togDispA')}</div>
   <h2 class="sec">Próximas</h2>
@@ -577,7 +671,7 @@ function fichaAlumno(id){
     ...cas.map(c=>`<div class="card ev"><div class="hr" style="width:auto;font-size:13px">${fechaCorta(c.fecha)}<br>${c.hora}</div><div class="bar" style="background:var(--acc)"></div><div class="grow"><b>Cancha abierta ${c.cat}ª</b><div class="mut">Cancha ${c.cancha}</div></div></div>`)].join(''):'<div class="card empty">Sin clases próximas.</div>'}
   <div class="stack" style="margin-top:14px">
     <button class="btn" onclick="formClase({alumnos:['${a.id}'],fecha:ui.tab==='agenda'?ui.dia:hoy()})">Reservar clase</button>
-    <button class="btn wa" onclick="waAl('${a.id}')">Escribirle por WhatsApp</button>
+    <button class="btn wa" onclick="waAl('${a.id}')">${ic('wa')} Escribirle por WhatsApp</button>
     <div class="btns" style="margin-top:0"><button class="btn sec" onclick="formAlumno('${a.id}')">Editar datos</button><button class="btn danger" onclick="if(armedBtn(this,'¿Seguro?'))borrarAlumno('${a.id}')">Eliminar</button></div></div>`);
 }
 function waAl(id){const a=al(id);wa(`¡Hola ${first(a.nombre)}! 🎾`,a.tel)}
@@ -642,7 +736,7 @@ function formCancha(pre){
   <div class="field"><label>2 · Horario — alumnos que pueden ${fechaLarga(f.fecha).replace(/^(Hoy|Mañana), /,'').toLowerCase()}</label>
   ${blocks.map(x=>{const on=bloqueDe(parseInt(f.hora))===x.b;return `<button class="pick${on?' on':''}" ${x.past?'disabled style="opacity:.35"':''} onclick="ui.form.hora='${pad(x.s)}:00';formCancha()">
     <b style="width:64px;flex:none">${x.s}–${x.e} hs</b><div class="grow"><div class="meter" style="margin:0"><i style="width:${x.n/max*100}%;${x.n>=4?'':'background:var(--mut)'}"></i></div></div>
-    <span style="width:78px;text-align:right;font-weight:800;font-size:13px;color:${x.n>=4?'var(--acc)':'var(--mut)'}">${x.past?'pasó':x.n+' libre'+(x.n===1?'':'s')}${best&&x.b===best.b&&x.n?' ⭐':''}</span></button>`}).join('')}</div>
+    <span style="width:78px;text-align:right;font-weight:800;font-size:13px;color:${x.n>=4?'var(--acc)':'var(--mut)'}">${x.past?'pasó':x.n+' libre'+(x.n===1?'':'s')}${best&&x.b===best.b&&x.n?' '+ic('star','width:14px;height:14px;color:var(--acc);vertical-align:-2px'):''}</span></button>`}).join('')}</div>
   <div class="card opp"><div class="big" style="font-size:16px;font-weight:800">${lib.length} alumno${lib.length===1?'':'s'} pueden a las ${f.hora}</div>
     <div style="margin-top:8px;display:flex;gap:6px;flex-wrap:wrap"><span class="badge b-Drive">${cnt('Drive')} Drive</span><span class="badge b-Revés">${cnt('Revés')} Revés</span><span class="badge b-Ambas">${cnt('Ambas')} Ambas</span></div></div>
   <div class="field"><label>3 · Elegí los jugadores — ${f.jugadores.length}/4 ${nec.libres>0&&f.jugadores.length?'· '+necTxt({jugadores:f.jugadores}).replace('Faltan','faltan'):''}</label>
@@ -652,9 +746,9 @@ function formCancha(pre){
   <div class="two"><div class="field"><label>Hora exacta</label><select onchange="ui.form.hora=this.value;formCancha()">${horas.map(h=>`<option${h===f.hora?' selected':''}>${h}</option>`).join('')}</select></div>
   <div class="field"><label>Cancha</label><select onchange="ui.form.cancha=+this.value">${[1,2,3,4,5,6].map(n=>`<option value="${n}"${n==f.cancha?' selected':''}>Cancha ${n}</option>`).join('')}</select></div></div>
   <div class="field"><label>Precio por persona</label><input type="number" inputmode="numeric" value="${f.precio}" oninput="ui.form.precio=this.value"></div>
-  <div style="position:sticky;bottom:0;padding-top:8px;background:#111a2b"><button class="btn" onclick="guardarCancha()">${f.id?'Guardar cambios':`Crear cancha abierta (${f.jugadores.length}/4)`}</button></div>`);
+  <div style="position:sticky;bottom:0;padding-top:8px;background:#0C1019"><button class="btn" onclick="guardarCancha()">${f.id?'Guardar cambios':`Crear cancha abierta (${f.jugadores.length}/4)`}</button></div>`);
 }
-function pickJug(id){const f=ui.form;if(!f.jugadores.includes(id)&&f.jugadores.length>=4)return toast('Ya tenés 4 jugadores');tog(f.jugadores,id);formCancha()}
+function pickJug(id){const f=ui.form;if(!f.jugadores.includes(id)&&f.jugadores.length>=4)return toast('Ya tenés 4 jugadores');tog(f.jugadores,id);if(f.jugadores.length===4&&f.jugadores.includes(id)){confetti();buzz([30,40,60])}formCancha()}
 function guardarCancha(){
   const f=ui.form;
   if(profeOcupado(f.fecha,f.hora,f.id))return toast('Ya tenés algo a esa hora');
@@ -669,18 +763,18 @@ function detalleCancha(id){
   const c=D.canchas.find(x=>x.id===id);if(!c)return closeSheet();ui.caId=id;
   const n=necesidad(c),sug=n.libres>0?sugeridos(c):[];
   openSheet(`<h3>Cancha abierta · ${c.cat}ª</h3><div class="mut">${fechaLarga(c.fecha)} · ${c.hora} hs · Cancha ${c.cancha} · ${money(c.precio)} c/u</div>
-  ${n.libres>0?`<div class="need" style="margin-top:10px">${necTxt(c)}</div>`:`<div style="margin-top:10px;color:var(--ok);font-weight:800">¡Cancha completa! 🎉</div>`}
+  ${n.libres>0?`<div class="need" style="margin-top:10px">${necTxt(c)}</div>`:`<div style="margin-top:10px;color:var(--ok);font-weight:800">${ic('trophy','margin-right:6px')}¡Cancha completa!</div>`}
   ${slotsHtml(c,true)}
   ${n.libres>0?`<h2 class="sec">Sugeridos (${sug.length}) <span style="text-transform:none;letter-spacing:0">libres, nivel y posición</span></h2>
     ${sug.length?sug.slice(0,10).map(a=>{const fit=a.pos==='Ambas'||(a.pos==='Drive'&&n.d)||(a.pos==='Revés'&&n.r);
       return `<div class="pick">${av(a,'sm')}<div class="grow"><b>${esc(a.nombre)}</b><div class="mut">${a.cat}ª · <span style="color:${a.pos==='Drive'?'var(--drive)':a.pos==='Revés'?'var(--reves)':'var(--acc)'}">${a.pos}</span>${fit?' ✓':''}${a.profe!==D.profe?' · de '+esc(D.profes.find(p=>p.id===a.profe).nombre):''}</div></div>
       <button class="btn sm" style="width:auto" onclick="addJug('${a.id}')">Sumar</button></div>`}).join(''):'<div class="card empty">No hay alumnos libres de ese nivel a esa hora. Probá invitar por WhatsApp.</div>'}`:''}
   <div class="stack" style="margin-top:14px">
-    <button class="btn wa" onclick="waCancha('${c.id}')">${n.libres>0?'Invitar por WhatsApp':'Avisar al grupo por WhatsApp'}</button>
+    <button class="btn wa" onclick="waCancha('${c.id}')">${ic('wa')} ${n.libres>0?'Invitar por WhatsApp':'Avisar al grupo por WhatsApp'}</button>
     <div class="btns" style="margin-top:0"><button class="btn sec" onclick="formCancha(${esc(JSON.stringify(c))})">Editar</button><button class="btn danger" onclick="if(armedBtn(this,'¿Seguro?')){D.canchas=D.canchas.filter(x=>x.id!=='${c.id}');save();closeSheet();toast('Cancha eliminada')}">Eliminar</button></div></div>`);
 }
 function addJug(aid){const c=D.canchas.find(x=>x.id===ui.caId);if(c.jugadores.length>=4)return toast('La cancha ya está completa');
-  c.jugadores.push(aid);save();toast(first(al(aid).nombre)+' sumado/a ✓');detalleCancha(c.id);render()}
+  c.jugadores.push(aid);save();if(c.jugadores.length===4){confetti();buzz([30,40,60])}else buzz(15);toast(first(al(aid).nombre)+' sumado/a ✓');detalleCancha(c.id);render()}
 function remJug(aid){const c=D.canchas.find(x=>x.id===ui.caId);c.jugadores=c.jugadores.filter(x=>x!==aid);save();detalleCancha(c.id);render()}
 function waCancha(id){
   const c=D.canchas.find(x=>x.id===id),n=necesidad(c);
@@ -703,7 +797,7 @@ function importar(file){
 }
 function entrar(){const s=$('#splash');s.classList.add('out');setTimeout(()=>s.remove(),500)}
 history.replaceState({tab:'hoy'},'');
-$('#spT').textContent=`¡Hola, Profe ${profe().nombre}!`;
+$('#spT').innerHTML=`¡Hola,<br><span class="gtxt">Profe ${esc(profe().nombre)}</span>!`;
 render();
 if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js');
 </script>
