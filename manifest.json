@@ -1,4 +1,4 @@
-{
+﻿{
   "name": "Profe Pádel",
   "short_name": "Profe Pádel",
   "description": "Organizá tus clases, alumnos y canchas abiertas.",
@@ -6,8 +6,8 @@
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#0d1422",
-  "theme_color": "#0d1422",
+  "background_color": "#07090F",
+  "theme_color": "#07090F",
   "lang": "es",
   "icons": [
     {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
